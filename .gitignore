@@ -25,6 +25,10 @@ packages/
 *.vcxproj.user
 *.rsuser
 
+# Local configuration files
+*.local.json
+*.Local.json
+
 # Launch settings and environment files
 launchSettings.json
 *.pubxml

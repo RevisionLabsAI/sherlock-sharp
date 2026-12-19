@@ -36,6 +36,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
+    <!-- 10.0.405, not 8.0.0: SourceLink 8.0.0 pulls Microsoft.Build.Tasks.Git 8.0.0, which has
+         GHSA-23fw-v26w-5fgq (CVE-2026-62900, information disclosure) with no 8.x fix. Build-time only. -->
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.405" PrivateAssets="All" />
   </ItemGroup>
 </Project>
